@@ -29,7 +29,7 @@ def main():
 
         if choice == "1":
             handle_idea_input(state)
-        elif choice == "2":
+        elif choice == "2": 
             handle_clarifier(state)
         elif choice == "3":
             handle_refiner(state)
